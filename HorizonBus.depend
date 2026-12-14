@@ -1,0 +1,24 @@
+# depslib dependency file v1.0
+1743445502 source:e:\sae_dev_oyez_jin_g5s1b\horizonbus\main.c
+	<stdio.h>
+	<stdlib.h>
+
+1769031771 source:c:\users\nicol\onedrive\documents\nicolas\but_info\sae\sae_dev_oyez_jin_g5s1b_1.01.02\sae_dev_oyez_jin_g5s1b\horizonbus\fonctions.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"types.h"
+	"fonctions.h"
+
+1769068058 c:\users\nicol\onedrive\documents\nicolas\but_info\sae\sae_dev_oyez_jin_g5s1b_1.01.02\sae_dev_oyez_jin_g5s1b\horizonbus\types.h
+
+1768516974 c:\users\nicol\onedrive\documents\nicolas\but_info\sae\sae_dev_oyez_jin_g5s1b_1.01.02\sae_dev_oyez_jin_g5s1b\horizonbus\fonctions.h
+	"types.h"
+
+1768517006 source:c:\users\nicol\onedrive\documents\nicolas\but_info\sae\sae_dev_oyez_jin_g5s1b_1.01.02\sae_dev_oyez_jin_g5s1b\horizonbus\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"types.h"
+	"fonctions.h"
+
